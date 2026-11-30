@@ -3,7 +3,7 @@
   "published": "2026-11-27 13:02 CET",
   "summary": "First beta: Closed column and Closed in version chips on Actions and All comments, untracked changes stand out, tidier Hot topic and Report cards",
   "dev": {
-    "lastChange": "2026-11-27 13:02 CET",
-    "summary": "0.12.0-beta published"
+    "lastChange": "2026-11-30 14:53 CET",
+    "summary": "0.13.0-dev.1: new clause page layout (tiles above the text, foldable; clause list folds to numbers)."
   }
 }
