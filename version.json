@@ -3,7 +3,7 @@
   "published": "2026-11-27 13:02 CET",
   "summary": "First beta: Closed column and Closed in version chips on Actions and All comments, untracked changes stand out, tidier Hot topic and Report cards",
   "dev": {
-    "lastChange": "2026-11-30 16:30 CET",
-    "summary": "0.13.0-dev.3: Remove from Hot topics keeps the texts; Earlier hot topics with Put back."
+    "lastChange": "2026-11-30 16:51 CET",
+    "summary": "0.13.0-dev.4: Hot topics also lists hot clauses that are not in the latest version (Not in vN)."
   }
 }
