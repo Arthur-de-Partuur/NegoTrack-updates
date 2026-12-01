@@ -3,7 +3,7 @@
   "published": "2026-11-27 13:02 CET",
   "summary": "First beta: Closed column and Closed in version chips on Actions and All comments, untracked changes stand out, tidier Hot topic and Report cards",
   "dev": {
-    "lastChange": "2026-12-01 10:50 CET",
-    "summary": "0.13.0-dev.7: one Hot topic button in the top bar; a part of a clause (1.3 (b), 8.4.2) can be a hot topic; clearer where you are on clause pages."
+    "lastChange": "2026-12-01 11:19 CET",
+    "summary": "0.13.0-dev.8: Report key terms fold, and their tick boxes no longer jump."
   }
 }
