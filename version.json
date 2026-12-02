@@ -3,7 +3,7 @@
   "published": "2026-11-27 13:02 CET",
   "summary": "First beta: Closed column and Closed in version chips on Actions and All comments, untracked changes stand out, tidier Hot topic and Report cards",
   "dev": {
-    "lastChange": "2026-12-01 11:22 CET",
-    "summary": "0.13.0-dev.9: Report hot topics and key terms fold."
+    "lastChange": "2026-12-02 10:54 CET",
+    "summary": "Feature use counter (Settings → Info → For developers only)"
   }
 }
